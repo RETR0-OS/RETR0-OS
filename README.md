@@ -9,7 +9,7 @@ When I'm not pushing commits or wrestling with merge conflicts, you'll find me c
 
 ## 🚀 Some of my Works
 
-### 🧩 ModelForge – No-code LLM Finetuning ([repo](https://github.com/RETR0-OS/ModelForge))
+### 🧩 ModelForge – No-code LLM Finetuning ([repo](https://github.com/ForgeOpus/ModelForge))
 A no-code toolkit to finetune LLMs on your local GPU—just upload data, pick a task, and deploy later. Built for fast iteration at hackathons and in early-stage prototyping, with automatic hardware detection and a guided React UI.
 - 💡 Key features: task presets (classification, Q&A, chat), dataset upload with schema hints, experiment tracking, and one-click export of fine‑tuned weights.
 - 🔐 Privacy by design: everything runs locally; no cloud dependency required.
