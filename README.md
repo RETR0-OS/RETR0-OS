@@ -9,7 +9,7 @@ When I'm not pushing commits or wrestling with merge conflicts, you'll find me c
 
 ## 🚀 Some of my Works
 
-### 🧩 ModelForge – No-code LLM Finetuning ([repo](https://github.com/ForgeOpus/ModelForge))
+### 🧩 ModelForge – No-code LLM Finetuning ([repo](https://github.com/ForgeOpus/ModelForge)) ([live link](https://pypi.org/project/modelforge-finetuning/)) ([docs](https://modelforge-finetuning.readthedocs.io/en/latest/))
 A no-code toolkit to finetune LLMs on your local GPU—just upload data, pick a task, and deploy later. Built for fast iteration at hackathons and in early-stage prototyping, with automatic hardware detection and a guided React UI.
 - 💡 Key features: task presets (classification, Q&A, chat), dataset upload with schema hints, experiment tracking, and one-click export of fine‑tuned weights.
 - 🔐 Privacy by design: everything runs locally; no cloud dependency required.
@@ -17,6 +17,26 @@ A no-code toolkit to finetune LLMs on your local GPU—just upload data, pick a 
 - 🧩 Integrations: export an inference endpoint you can drop into your app.
 - 🛠️ Tech stack: React, FastAPI, Hugging Face Transformers, PEFT, bitsandbytes, Docker (optional).
 - 🎯 Why it stands out: true no‑code finetuning that actually works on laptops, enabling rapid model iteration without MLOps overhead.
+---
+
+### 🎨 VisionForge – Visual Neural Network Builder ([repo](https://github.com/ForgeOpus/visionforge)) ([live link](https://visionforge.forgeopus.org))
+A drag-and-drop platform for designing deep learning architectures that generates production-ready PyTorch and TensorFlow code with automated shape inference. Secured first place in the HackASU hackathon by the Claude Builders' Club @ ASU.
+- 🧩 **Visual Prototyping**: Build complex neural networks via an intuitive node-based drag-and-drop interface.
+- 📐 **Automatic Shape Inference**: Eliminates "dimension mismatch" errors by dynamically calculating tensor shapes between layers.
+- 🤖 **AI-Powered Assistance**: Intelligent suggestions to optimize architecture design and help select the best layers for specific tasks.
+- 📦 **One-Click Export**: Instantly transform visual diagrams into clean, documented Python code for PyTorch or TensorFlow.
+- 🛠️ **Tech stack**: TypeScript, React, Python, PyTorch, TensorFlow, Tailwind CSS.
+- 🎯 **Why it stands out**: It bridges the gap between architectural intuition and code implementation, making deep learning accessible without getting bogged down in boilerplate syntax.
+---
+
+### 🔗 Short Kings – Production-Grade URL Shortener ([repo](https://github.com/RETR0-OS/MLH_PE_URL_Shortener)) ([docs](https://retr0-os.github.io/MLH_PE_URL_Shortener/))
+A production-hardened URL shortening service built to withstand high-concurrency loads, securing 3rd place at the inaugural MLH Production Engineering Hackathon in partnership with Meta.
+- 🚀 **Scalability at Scale**: Designed and stress-tested to handle 500+ concurrent users using k6 and Nginx load balancing.
+- 🛡️ **Fault Tolerance**: 91% test coverage coupled with chaos engineering failure-mode documentation and circuit breakers for Redis outages.
+- 🚨 **Full-Stack Observability**: Integrated Prometheus, Grafana, Loki, and Jaeger to provide real-time metrics, logs, and distributed tracing.
+- ⚙️ **Architectural Precision**: Optimized request handling via Gunicorn's pre-fork workers and implemented Redis caching to eliminate DB bottlenecks.
+- 🛠️ **Tech stack**: Python, Flask, Redis, PostgreSQL, Nginx, Docker, Prometheus, Grafana, Jaeger, Trivy.
+- 🎯 **Why it stands out**: A masterclass in "production over prototype"—prioritizing observability, security scans, and infrastructure resilience over just building a basic UI.
 ---
 
 ### 💻 code_stream ([repo](https://github.com/RETR0-OS/code_stream))
@@ -39,15 +59,6 @@ Django‑based LMS for Neurologic Music Therapy Services of Arizona (NMTSA) feat
 - 🎯 Why it stands out: designed with inclusive education in mind—simple, secure, and focused on essentials a small nonprofit actually needs.
 ---
 
-### 🎨 DataCanvas – Paint Your Dataset! ([repo](https://github.com/RETR0-OS/spring-dataset-builder))
-An MS‑Paint‑style dataset builder to draw synthetic datasets up to 5 dimensions, persist them for later wrangling, and export to CSV for ML pipelines.
-- ✏️ Visual authoring: sketch classes and clusters directly on a canvas.
-- 🗃️ Persistence: save to MySQL for reproducible experiments.
-- 📤 Export: one‑click CSV for training/validation workflows.
-- 🛠️ Tech stack: Spring Boot (Java), HTML/CSS/JavaScript, MySQL.
-- 🎯 Why it stands out: turns dataset prototyping into a fast, visual loop—no notebooks required.
----
-
 ### 🗣️ Saarthi – AI Voice Assistant for Government Schemes ([repo](https://github.com/RETR0-OS/saarthi_voice_assistant))
 A privacy‑first, voice‑forward assistant that helps citizens discover and understand Indian government schemes, with on‑device LLMs and secure identity.
 - 🗣️ Multi‑modal I/O: converse in Hindi/English via text or voice.
@@ -58,24 +69,11 @@ A privacy‑first, voice‑forward assistant that helps citizens discover and un
 - 🎯 Why it stands out: practical AI for public services—offline‑capable, private by default, and actually usable by non‑technical audiences.
 ---
 
-### 🚗 ProjectSpyn – Autonomous Car Driving ([repo](https://github.com/RETR0-OS/ProjectSpyn----Autonomous-Car-Drivnng))
-A MATLAB robotics control system for LEGO Mindstorms EV3, built to improve mobility for specially‑abled individuals through personalized, autonomous maze navigation.
-- 🔧 EV3 integration: motor/sensor control via MATLAB for deterministic behavior.
-- 🧭 Autonomy: navigation routines for path planning and obstacle handling in a maze‑like city.
-- ♿ Mission‑driven: inclusive design focused on assisted mobility.
-- 🛠️ Tech stack: MATLAB, LEGO Mindstorms EV3.
-- 🎯 Why it stands out: applies autonomy to a real accessibility challenge—not just a toy self‑driving demo.
----
-
 ## 🌐 Let's Connect
 - **Portfolio & Projects**: [Devpost](https://devpost.com/ajinda17) – Where I showcase my hackathon wins and projects
 - **Professional Network**: [LinkedIn](https://www.linkedin.com/in/aadityajindal12/) – Let's connect!
 - **Tech Musings**: [X (Twitter)](https://x.com/jindalAaditya12) – Hot takes and tech discussions
 - **GitHub**: [RETR0-OS](https://github.com/RETR0-OS) – You're already here!
-
-## 🤝 Community & Organizations
-Proud member of:
-- **[2025 Arizona Opportunity Hack](https://github.com/2025-Arizona-Opportunity-Hack)** – Building tech solutions for nonprofits and social good. Part of Team Coderz, where we developed an inclusive Learning Management System for NMTSA (Neurologic Music Therapy Services of Arizona).
 
 ## 🛠️ Tech Stack & Skills
 **Languages**: Python, Java, C#, TypeScript/JavaScript, SQL, MATLAB, C  
