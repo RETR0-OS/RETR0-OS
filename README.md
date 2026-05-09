@@ -85,7 +85,7 @@ A privacy‑first, voice‑forward assistant that helps citizens discover and un
 ---
 
 ## 💬 Thanks For Reading!
-I'm always excited to collaborate on innovative projects, discuss the latest in AI/ML, or just geek out about technology. Whether you're a recruiter looking for someone who can ship production code and handle technical challenges, or a fellow developer wanting to collaborate—I'd love to connect!
+I'm always excited to collaborate on innovative projects, discuss the latest in AI/ML, or just geek out about technology. Whether you're a recruiter looking for someone who can ship production code and handle technical challenges, or a fellow developer wanting to collaborate, I'd love to connect!
 
 Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/aadityajindal12/) or check out my projects above. Let's build something amazing together! 🚀
 
