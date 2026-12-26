@@ -70,7 +70,7 @@ A privacy‑first, voice‑forward assistant that helps citizens discover and un
 ---
 
 ## 🌐 Let's Connect
-- **Portfolio & Projects**: [Devpost](https://devpost.com/ajinda17) – Where I showcase my hackathon wins and projects
+- **Portfolio & Projects**: [Portfolio](https://aadityajindal.tech) – Where I showcase my hackathon wins and projects
 - **Professional Network**: [LinkedIn](https://www.linkedin.com/in/aadityajindal12/) – Let's connect!
 - **Tech Musings**: [X (Twitter)](https://x.com/jindalAaditya12) – Hot takes and tech discussions
 - **GitHub**: [RETR0-OS](https://github.com/RETR0-OS) – You're already here!
